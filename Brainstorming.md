@@ -20,3 +20,4 @@
 - Rolling skull who gets new abilities as you find bones (a la Samus in Metroid)
 - Ghost can leave body to traverse areas (puzzle game)
 - Limited number of corpses to spend on doing stuff
+- You die and continue from a place of death in a different time period in the future
