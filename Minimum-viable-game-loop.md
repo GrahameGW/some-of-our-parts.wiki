@@ -1,6 +1,6 @@
 Here’s the minimum viable game loop I thought up for it:
 * **First level**
- > 2 simple enemy types, 2 simple traversal challenges
+ > 2 simple enemy types (slime, eyebat, zombie?), 2 simple traversal challenges (spike pit, ladder, water?)
 * **First altar**
  > Interact and initiate sacrifice
 * **Restart first lvl minus a random limb**
