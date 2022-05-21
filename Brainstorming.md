@@ -17,3 +17,4 @@
 - Katamari Supernova (start as atom after star death and become a new star)
 - Metroidvania where dungeon rearranges on death to change start room into the room you died in
 - Papers, Please where you admit souls into the afterlife
+- Rolling skull who gets new abilities as you find bones (a la Samus in Metroid)
