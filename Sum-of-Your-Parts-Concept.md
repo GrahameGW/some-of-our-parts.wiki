@@ -1,0 +1,9 @@
+- 2D side scrolling metroidvania or dungeon crawler
+- Premise: You are a hero or skeleton (depending on aesthetic) who is trying to get to the end of the dungeon. There are gates that can only be passed by sacrificing yourself, which results in you either dying and coming back with 1 fewer limb than you currently have or simply sacrificing a limb (could be randomized, could let you choose)
+- You can also find new bones or graft parts to attach to yourself in place of missing limbs. These limbs will have new characteristics but also likely some drawbacks:
+  - A arm made of stone that lets you smash through some obstacles but makes it so you can't swim
+  - Get tiger claw bones which give you a slash attack but you can't open doors
+- Skeleton might be able to hide bones for later retrieval?
+- Persistent or randomized world? 
+- Limbs could use a "brass fastener style" (think paper puppets with fasteners for limbs). This reduces the need for for animation cycles (limbs move via programming rotation) and perhaps expands art to multiple team members.
+  - Makes programming limb attachment as easy as swapping in and out new limbs.
